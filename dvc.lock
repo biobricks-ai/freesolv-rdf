@@ -1,0 +1,15 @@
+schema: '2.0'
+stages:
+  build:
+    cmd: .venv/bin/python stages/01_convert_rdf.py
+    deps:
+    - path: stages/01_convert_rdf.py
+      hash: md5
+      md5: 12fa22e50c1e5ad2e472201b4d605bc1
+      size: 2601
+    outs:
+    - path: brick
+      hash: md5
+      md5: 1a2afd065d8dc4537a57f330179d3735.dir
+      size: 645924
+      nfiles: 1
