@@ -1,0 +1,16 @@
+{
+  "canonical_source": "freesolv",
+  "canonical_rows": 642,
+  "distinct_evidence": "Experimental hydration free energy for neutral small molecules in water",
+  "license": "CC BY 4.0",
+  "license_evidence": [
+    "https://github.com/MobleyLab/FreeSolv",
+    "/mnt/raid2/biobricks/freesolv/.bb/source.jsonld"
+  ],
+  "aliases": {
+    "hf-skfp-freesolv": "Same 642 structures and labels with derived train/test split and fingerprint packaging",
+    "moleculenet-freesolv-hydration-csv": "Alternate MoleculeNet/DeepChem packaging of the same benchmark",
+    "freesolv-hydration-free-energy-dataset": "Alternate SAMPL.csv download of the same FreeSolv source family"
+  },
+  "decision": "build canonical source once; do not create duplicate evidence graphs for aliases"
+}

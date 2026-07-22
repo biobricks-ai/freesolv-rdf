@@ -10,10 +10,11 @@
   "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
   "prov:wasDerivedFrom": {
     "@type": "dcat:Dataset",
-    "@id": "https://github.com/biobricks-ai/freesolv",
-    "dcterms:identifier": "biobricks-ai/freesolv"
+    "@id": "https://github.com/MobleyLab/FreeSolv",
+    "dcterms:identifier": "MobleyLab/FreeSolv",
+    "dcterms:license": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "prov:generatedAtTime": "2026-01-15",
+  "prov:generatedAtTime": "2026-07-22",
   "dcterms:conformsTo": {
     "@id": "https://biobricks.ai/ontology/"
   }

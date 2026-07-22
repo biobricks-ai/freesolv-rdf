@@ -1,0 +1,15 @@
+{
+  "approved_namespaces": [
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "http://www.w3.org/2000/01/rdf-schema#",
+    "http://www.w3.org/2004/02/skos/core#",
+    "http://purl.org/dc/terms/",
+    "http://www.w3.org/ns/prov#",
+    "http://semanticscience.org/resource/",
+    "http://purl.obolibrary.org/obo/"
+  ],
+  "local_namespaces": ["https://biobricks.ai/freesolv-rdf/"],
+  "allowed_classes": [],
+  "allowed_predicates": [],
+  "min_score": 80
+}

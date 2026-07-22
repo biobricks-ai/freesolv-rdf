@@ -1,0 +1,11 @@
+{
+  "status": "built-artifact-push-blocked",
+  "local_build": "pass",
+  "tests": "3 passed",
+  "rdf_parse": "pass (full artifact; 7708 distinct triples)",
+  "coverage_thresholds": "pass (642/642 source and eligible records; 100% identifier and semantic-field coverage; zero exclusions)",
+  "ontology_policy": "pass (score 100 on full graph)",
+  "artifact": "brick/freesolv-rdf.nt",
+  "artifact_push": "blocked",
+  "blocker": "AWS session expired; run aws login, then dvc repro and dvc push -r s3.biobricks.ai"
+}
