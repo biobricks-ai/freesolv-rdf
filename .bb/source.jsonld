@@ -1,0 +1,41 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/freesolv-rdf",
+  "dcterms:title": "FreeSolv (RDF conversion)",
+  "dcterms:description": "RDF/N-Triples conversion of the FreeSolv database of experimental and calculated hydration free energies for 642 small neutral molecules, expressed with the BioBricks ontology. Built from the biobricks-ai/freesolv brick, which packages the FreeSolv database originally published by the Mobley lab (MobleyLab/FreeSolv).",
+  "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+  "biobricks:licenseName": "CC BY 4.0",
+  "biobricks:licenseClass": "attribution",
+  "biobricks:merckCommercialUse": "permitted",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "https://github.com/MobleyLab/FreeSolv (README / LICENSE)",
+      "quote": "the data here is covered by the enclosed LICENSE file, specifying CC-BY 4.0, and the code covered by LICENSE_code, an MIT license.",
+      "confidence": "high"
+    },
+    {
+      "source": ".bb/sources.jsonld",
+      "quote": "\"dcterms:license\": \"https://creativecommons.org/licenses/by/4.0/\"",
+      "confidence": "high"
+    },
+    {
+      "source": "stages/01_convert_rdf.py",
+      "quote": "Source: biobricks-ai/freesolv ... subprocess.run([\"biobricks\", \"install\", \"freesolv\"]",
+      "confidence": "high"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by BioBricks licensing-provenance annotation agent (Claude). The convert stage installs the biobricks-ai/freesolv brick and re-serializes it to RDF; that brick packages the upstream FreeSolv database (MobleyLab/FreeSolv), whose README states the data is CC-BY 4.0 (code separately MIT). The RDF conversion only reshapes the same data, so it inherits CC BY 4.0: licenseClass=attribution, commercial use permitted with attribution. Human may confirm the intermediate biobricks-ai/freesolv brick did not alter licensing.",
+  "dcterms:creator": "Mobley Lab (David L. Mobley et al.)",
+  "dcterms:publisher": "FreeSolv (MobleyLab/FreeSolv)",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://github.com/biobricks-ai/freesolv",
+      "dcterms:title": "biobricks-ai/freesolv (packaging of the FreeSolv database)",
+      "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+      "dcat:landingPage": "https://github.com/MobleyLab/FreeSolv"
+    }
+  ]
+}
